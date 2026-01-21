@@ -1,5 +1,4 @@
-
-# 🚀 Mini Data Analytics - Automation Daily Report
+# 🚀 Automation Daily Report
 
 Aplikasi PyQt6 untuk otomatisasi pengambilan data dari beberapa file Excel (IMM/TCM/BEK/GPK/JBG/TIS/SUM),
 mengisi Draft output, dan menyiapkan file untuk Power BI Dashboard.
@@ -30,18 +29,24 @@ mengisi Draft output, dan menyiapkan file untuk Power BI Dashboard.
 ```bash
 pip install -r requirements.txt
 ```
+
 ## Menjalankan
+
 Masuk folder app/ lalu jalankan:
+
 ```bash
 run.bat
 ```
+
 Atau via python:
+
 ```bash
 python app/main.py
 ```
+
 ## ⚠️ Catatan Konfigurasi
 
 File `inputan.json` berisi **contoh konfigurasi**.
 
-User perlu menyesuaikan **path file Excel** sesuai environment masing-masing  
+User perlu menyesuaikan **path file Excel** sesuai environment masing-masing
 (seperti lokasi file di komputer lokal).
