@@ -1,14 +1,14 @@
 {
     "file": {
-        "IMM": "D:/SMT6/MAGANG/MAGANG ITM/Intern/Mini Data Analyst/Januari/20 Januari 2026/IMM Operation Performance 2026_New  (2).xlsm",
-        "TCM": "D:/SMT6/MAGANG/MAGANG ITM/Intern/Mini Data Analyst/Januari/20 Januari 2026/1_TCM & TIS Production Report as 19 January 2026 R.xlsx",
-        "BEK": "D:/SMT6/MAGANG/MAGANG ITM/Intern/Mini Data Analyst/Januari/20 Januari 2026/19. BEK Production Report as of Jan 19th, 2026.xlsx",
-        "GPK": "D:/SMT6/MAGANG/MAGANG ITM/Intern/Mini Data Analyst/Januari/20 Januari 2026/GPK Daily Report January 19, 2026.xlsx",
-        "JBG": "D:/SMT6/MAGANG/MAGANG ITM/Intern/Mini Data Analyst/Januari/20 Januari 2026/JBG Daily Report Jan 19th' 2026.xlsx",
-        "TIS": "D:/SMT6/MAGANG/MAGANG ITM/Intern/Mini Data Analyst/Januari/20 Januari 2026/1_TCM & TIS Production Report as 19 January 2026 R.xlsx",
-        "SUM": "D:/SMT6/MAGANG/MAGANG ITM/Intern/Mini Data Analyst/Januari/20 Januari 2026/SUM_QUALITY 20 Jan.xlsm",
-        "Output": "D:/SMT6/MAGANG/MAGANG ITM/MINI DATA ANALYTICS/data/draft/Draft_Daily.xlsx",
-        "Summary": "D:/SMT6/MAGANG/MAGANG ITM/Intern/Mini Data Analyst/Januari/20 Januari 2026/19 January R3_Margin.xlsx"
+        "IMM": "D:/SMT6/MAGANG/MAGANG ITM/Intern/Mini Data Analyst/Januari/21 Januari 2026/IMM Operation Performance 2026_New  (2).xlsm",
+        "TCM": "D:/SMT6/MAGANG/MAGANG ITM/Intern/Mini Data Analyst/Januari/21 Januari 2026/1_TCM & TIS Production Report as 20 January 2026 R.xlsx",
+        "BEK": "D:/SMT6/MAGANG/MAGANG ITM/Intern/Mini Data Analyst/Januari/21 Januari 2026/20. BEK Production Report as of Jan 20th, 2026.xlsx",
+        "GPK": "D:/SMT6/MAGANG/MAGANG ITM/Intern/Mini Data Analyst/Januari/21 Januari 2026/GPK Daily Report January 20, 2026.xlsx",
+        "JBG": "D:/SMT6/MAGANG/MAGANG ITM/Intern/Mini Data Analyst/Januari/21 Januari 2026/JBG Daily Report Jan 20th' 2026.xlsx",
+        "TIS": "D:/SMT6/MAGANG/MAGANG ITM/Intern/Mini Data Analyst/Januari/21 Januari 2026/1_TCM & TIS Production Report as 20 January 2026 R.xlsx",
+        "SUM": "D:/SMT6/MAGANG/MAGANG ITM/Intern/Mini Data Analyst/Januari/21 Januari 2026/SUM_QUALITY 21 Jan.xlsm",
+        "Output": "D:/SMT6/MAGANG/MAGANG ITM/Automation Daily Report/Dashboard/data/draft/Draft_Daily.xlsx",
+        "Summary": "D:/SMT6/MAGANG/MAGANG ITM/Intern/Mini Data Analyst/Januari/21 Januari 2026/19 January R3_Margin.xlsx"
     },
     "date": {
         "main_key": "BEK",
@@ -705,7 +705,7 @@
                 "Daily": [
                     {
                         "source_sheet": "Dashboard",
-                        "source_cell": "E23",
+                        "source_cell": "F24",
                         "target_sheet": "Daily Production Report",
                         "target_cell": "G13"
                     }
@@ -713,7 +713,7 @@
                 "MTD": [
                     {
                         "source_sheet": "Dashboard",
-                        "source_cell": "G23",
+                        "source_cell": "H24",
                         "target_sheet": "Daily Production Report",
                         "target_cell": "H13"
                     }
@@ -819,5 +819,5 @@
     },
     "This_Month": "Jan",
     "Pro_Outlook_Sheet_Name": "Outlook 7 Jan 2026",
-    "this_Day": 20
+    "this_Day": 21
 }
