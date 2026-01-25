@@ -44,9 +44,3 @@ Atau via python:
 python app/main.py
 ```
 
-## ⚠️ Catatan Konfigurasi
-
-File `inputan.json` berisi **contoh konfigurasi**.
-
-User perlu menyesuaikan **path file Excel** sesuai environment masing-masing
-(seperti lokasi file di komputer lokal).
